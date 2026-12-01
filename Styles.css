@@ -1,0 +1,181 @@
+/* RESET BASE */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  background-color: #404c5d;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', sans-serif;
+}
+
+.Fondo {
+  background-color: #404c5d;
+  width: 100%;
+  flex: 1;
+}
+
+/* ENCABEZADO */
+.encabezado {
+  background-color: #212121;
+  padding: 0 clamp(20px, 5vw, 60px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+}
+
+.lista-encabezado {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.lista-encabezado a, .Letra1 {
+  color: #e7e1e1;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+/* TÍTULO Y BOTONES */
+.bloque-presentacion {
+  padding-top: 50px;
+  padding-left: clamp(20px, 5vw, 60px);
+  padding-right: clamp(20px, 5vw, 60px);
+}
+
+.Letra {
+  color: white;
+  font-size: clamp(32px, 4vw, 50px);
+  text-align: left;
+  margin: 0 0 10px 0;
+}
+
+.alineacionb1 {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 30px;
+  width: 100%;
+}
+
+.boton1 {
+  background-color: #404c5d;
+  border: 1px solid rgb(209, 213, 219);
+  border-radius: 15px;
+  color: #e7e1e1;
+  font-size: 18px;
+  font-weight: 600;
+  flex: 1 1 150px;
+  max-width: 200px;
+  height: 65px;
+  text-align: center;
+  box-shadow: 6px 6px 1px 0 rgba(0, 0, 0, 0.336);
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+}
+
+.boton1:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+}
+
+/* TARJETAS CONTENEDORAS (EN PC 3 EN FILA, EN CELULAR 1 COLUMNA) */
+.lista-lateral {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 30px;
+  list-style: none;
+  padding-left: clamp(20px, 5vw, 60px);
+  padding-right: clamp(20px, 5vw, 60px);
+  margin: 50px 0 0 0;
+  width: 100%;
+}
+
+.lista-lateral > li {
+  flex: 1 1 350px; /* Fuerza 1 columna pura en dispositivos de hasta ~1100px */
+  width: 100%;
+}
+
+.caja-lista {
+  background-color: #212121;
+  border: 1px solid rgb(209, 213, 219);
+  border-radius: 0.6rem;
+  color: #e7e1e1;
+  font-size: 18px;
+  line-height: 1.6;
+  padding: 30px;
+  min-height: 460px;
+  text-align: left;
+  box-shadow: 0 0 12px 4px rgba(0, 0, 0, 0.336);
+}
+
+.caja-lista ul {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.titulos-caja {
+  margin: 0 0 20px 0;
+  font-weight: 100;
+  font-size: 26px;
+}
+
+.textos-s {
+  margin: 0;
+  font-weight: 100;
+}
+
+/* DISTANCIA ENTRE PÁRRAFOS EN "SOBRE MI" */
+.texto-sobre-mi {
+  margin: 0 0 20px 0;
+  font-weight: 100;
+  line-height: 1.6;
+}
+
+.distancia-texto-caja {
+  margin-top: 12px;
+}
+
+.texto-formacion {
+  margin: 4px 0 14px 0;
+  font-size: 16px;
+  color: #cccccc;
+}
+
+/* FOOTER */
+.pie {
+  background-color: #212121;
+  padding: 20px 0;
+  margin-top: 60px;
+}
+
+.lista-footer {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style: none;
+  padding: 0 clamp(20px, 5vw, 60px);
+  margin: 0;
+  color: #e7e1e1;
+  font-size: 16px;
+}
+
+.lista-footer a {
+  color: #e7e1e1 !important;
+  text-decoration: none;
+}
